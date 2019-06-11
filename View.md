@@ -21,28 +21,28 @@ Methods
 Methods
 
 ***
-*_editItemDone((id), (title))
+* _editItemDone((id), (title))
 
 ![view4](https://user-images.githubusercontent.com/51446215/59267006-59e21200-8c49-11e9-8156-d0894f1fc78b.png)
 Methods
 
 ***
-*render((viewCmd), (parameter))
+* render((viewCmd), (parameter))
 
 ![view5](https://user-images.githubusercontent.com/51446215/59267583-e93bf500-8c4a-11e9-8771-02c7e993ab6d.png)
 Methods
 
 ***
-*_itemId((element))
-*_bindItemEditDone((handler))
-*_bindItemEditCancel((handler))
+* _itemId((element))
+* bindItemEditDone((handler))
+* _bindItemEditCancel((handler))
 
 ![view 6](https://user-images.githubusercontent.com/51446215/59267754-420b8d80-8c4b-11e9-9469-7155bff1814f.png)
 
 Methods
 
 ***
-*bind((event), (handler))
+* bind((event), (handler))
 
 
 
