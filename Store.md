@@ -8,7 +8,7 @@ Permet de créer un nouvel objet de stockage , créer un espace vide si il n'y a
 Paramètres :
 
 
-> **Nom**: _name_  |   **Type** : _String_  |**Description**  : _Le nom de la base de donnée que nous voulons utilisé_
+> **Nom**: _name_  |   **Type** : _String_  |**Description**  : _Le nom de la base de donnée que nous voulons utilisé._
 
 > **Nom**: _callback_   |**Type** : _Function_  | **Description**  : _Fonction de rappel_
 
