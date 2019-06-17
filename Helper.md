@@ -10,6 +10,7 @@ Permet de récupérer les éléments par le sélecteur CSS. qs signifie "querySe
 Permet de récupérer les éléments par le sélecteur CSS. qsa signifie "querySelectorAll" Utiliser dans View.
 * $on((target), (type), (callback), (useCapture))
 Permet d'encapsuler l'addEventListener est utilisé. Utiliser dans App. 
+
 Paramètres :
 
 > **Nom**: _target_   |**Type** : _object_  | **Description**  : _La cible_
